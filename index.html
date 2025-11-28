@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend MCQ Test - Dark Mode</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-dark-custom"> 
+
+    <div class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                
+                <div class="card quiz-card shadow-lg p-3 rounded-4 border-0">
+                    
+                    <div class="card-header quiz-header text-white text-center py-3 rounded-top-4">
+                        <h1 class="mb-0 fs-3">🚀 Frontend Developer MCQ Quiz</h1>
+                    </div>
+
+                    <div class="card-body p-4">
+
+                        <div id="start-page" class="text-center text-light">
+                            <h2>Get Started!</h2>
+                            <p class="lead text-secondary">Test your knowledge with 15 random Multiple Choice Questions.</p>
+                            <p class="text-secondary"><strong>Instructions:</strong></p>
+                            <ul class="list-unstyled text-start mx-auto p-3 bg-dark-subtle-custom rounded" style="max-width: 400px;">
+                                <li>👉 **Questions:** 15 out of 50 will be selected.</li>
+                                <li>👉 **Selection:** Choose exactly one option per question.</li>
+                                <li>👉 **Scoring:** Results will be calculated instantly upon submission.</li>
+                            </ul>
+                            <button id="start-btn" class="btn btn-success btn-lg mt-3 quiz-button">Start Test</button>
+                        </div>
+
+                        <div id="quiz-page" class="d-none">
+                            
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span id="question-counter" class="badge bg-secondary fs-6 p-2 rounded-pill">Q1 of 15</span>
+                                <div id="question-navigation" class="d-flex flex-wrap">
+                                    </div>
+                            </div>
+                            
+                            <h4 id="question-text" class="mb-4 text-white">Question goes here...</h4>
+                            
+                            <form id="options-form">
+                                </form>
+                            
+                            <div class="d-flex justify-content-between mt-4 pt-3 border-top border-secondary-subtle">
+                                <button id="prev-btn" class="btn btn-outline-secondary quiz-nav-btn" disabled>Previous</button>
+                                <button id="next-btn" class="btn btn-primary quiz-nav-btn">Next</button>
+                                <button id="submit-btn" class="btn btn-danger quiz-nav-btn d-none">Submit Test</button>
+                            </div>
+                        </div>
+
+                        <div id="result-page" class="d-none text-center text-light">
+                            <h2>Test Complete! 🏆</h2>
+                            <p class="lead text-secondary">Your score summary is below:</p>
+                            
+                            <div id="score-details" class="mt-4">
+                                </div>
+
+                            <button id="retake-btn" class="btn btn-warning btn-lg mt-4 quiz-button">Retake Test</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsy4H/U7p0D1P8Xw2Wz2S" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>
